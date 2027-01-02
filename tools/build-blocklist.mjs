@@ -22,7 +22,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 const SOURCE = {
   name: 'Phishing.Database',
-  url: 'https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt',
+  url: 'https://phish.co.za/latest/phishing-domains-ACTIVE.txt',
   homepage: 'https://github.com/mitchellkrogza/Phishing.Database',
   license: 'MIT',
 };
@@ -189,7 +189,7 @@ async function main() {
     refused: rejected.length,
     falsePositiveRate: FALSE_POSITIVE_RATE,
     builtAt: new Date().toISOString().slice(0, 10),
-    // The feed is a mutable branch ref with no signature, so this cannot prove
+    // The feed is a mutable URL with no signature, so this cannot prove
     // the content is right. What it does is make two builds comparable: an
     // unexplained asset change can be traced to the input it came from.
     sourceSha256: createHash('sha256').update(body).digest('hex'),
